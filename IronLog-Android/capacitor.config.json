@@ -1,0 +1,7 @@
+{
+  "appId": "app.ironlog.tracker",
+  "appName": "IronLog",
+  "webDir": "www",
+  "backgroundColor": "#0b0c0e",
+  "android": { "allowMixedContent": false }
+}
